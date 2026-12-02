@@ -1,81 +1,48 @@
-<!-- Header -->
-<h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:7A00FF&height=150&section=header&text=Hey,%20I'm%20Parth%20👨‍💻&fontSize=40&fontColor=ffffff" />
-</h1>
-<p align="center">
-  <em>
-    <b>Code Alchemist | Cloud Voyager | DevOps Dreamer | Relentless Creator... </b>
-  
-  </em>
-</p>
+<div align="center">
 
---- 
+# Parth Bhende
 
-## ✨ Who Am I?     https://parth11-c.github.io/PortfolioWebsite/
+**Full-Stack Developer** · Java & Spring Boot · React & React Native · Cloud & DevOps
 
-> **“A craftsman of code, a seeker of scale, a mind forever in motion.”**
- 
-- 🌌 Building **digital worlds** as a passionate **Full-Stack Developer**
-- ⚡ Turning ideas into robust, user-centric solutions—**from concept to cloud**
-- 🛠️ Fluent in the language of **Java, Spring Boot, React.js, React Native, MongoDB**
-- 🌍 Bridging front-end dreams with back-end power, one project at a time ....
-- ☁️ On an endless journey through **Cloud, AI, and DevOps frontiers**
-- Currently learning WordPress and exploring how to build modern, responsive, and content-driven websites. **
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://parth11-c.github.io/PortfolioWebsite/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parthbhende/)
+[![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parthbhende11@gmail.com)
+[![German B1](https://img.shields.io/badge/German-B1_Intermediate-2563EB?style=for-the-badge)](https://www.linkedin.com/in/parthbhende/)
 
-## 🌐 Let’s Connect & Create
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/parthbhende/" target="_blank">
-    <img src="https://img.icons8.com/color/96/000000/linkedin.png" width="55" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:parthbhende11@gmail.com" target="_blank">
-    <img src="https://img.icons8.com/color/96/000000/gmail-new.png" width="55" alt="Gmail"/>
-  </a>
-  <a href="https://github.com/parth11-c" target="_blank">
-    <img src="https://img.icons8.com/material-outlined/96/000000/github.png" width="55" alt="GitHub"/>
-  </a>
-  <a href="https://x.com" target="_blank">
-    <img src="https://img.icons8.com/ios-filled/96/1DA1F2/twitter.png" width="55" alt="X"/>
-  </a>
-</p>
+</div>
 
 ---
 
-## 🧰 Arsenal of Craft
+### About Me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,react,reactnative,expo,aws,docker,supabase,git,github,postman,js&perline=8" />
-</p>
-<p align="center">
-  <i>From cloud-native apps to mobile wonders, my toolkit is ever-evolving</i>
-</p>
-
----
-
-## 📊 The Story in Stats
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parth11-c&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-</p>
+- 💻 **Full-Stack Engineer** building end-to-end web and mobile applications from API design to cloud deployment.
+- ⚙️ Core focus on **Java, Spring Boot, React, React Native**, and relational/NoSQL databases.
+- ☁️ Currently exploring **Cloud architecture, DevOps workflows, AI integrations**, and **WordPress** for content-driven web experiences.
+- 🌍 **Languages:** English, Hindi, Marathi, and **German (B1 — Intermediate)**.
+- 📫 Open to full-stack roles, freelance builds, and open-source collaboration.
 
 ---
 
-## 🚀 Projects — Imagination Made Real
+### Tech Stack
 
-**Some of my proudest builds:**
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,js,react,reactnative,expo,mysql,mongodb,supabase,aws,docker,git,github,postman&perline=7" alt="Tech Stack" />
+</div>
 
-- 🎓 <b>Unified Online Student Project Platform</b> — Where students unite, collaborate, and turn ideas into impact across universities.
-- ⛏ <b>Mines (Freelance Project)</b> — A full-stack adventure for a real-world client, from vision to victory.
--   <b>ClgMart <b> - Where Strudents can sell & buy stuff to their fellow collage mates...
--   
 ---
 
-<h3 align="center"><i>“Every project begins as a spark. I shape it into fire.”</i></h3>
+### Selected Projects
 
-<!-- Footer -->
-<h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7A00FF,100:00C2FF&height=120&section=footer"/>
-</h1>
+| Project | Description | Type |
+| :--- | :--- | :--- |
+| **Unified Student Project Platform** | Collaborative hub enabling university students to team up, manage builds, and showcase academic work. | Full-Stack |
+| **Mines** | End-to-end web application designed, built, and deployed for a commercial client. | Freelance |
+| **ClgMart** | Peer-to-peer campus marketplace for students to buy and sell essentials within their college community. | Full-Stack |
+
+---
+
+### GitHub Overview
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parth11-c&layout=compact&theme=transparent&hide_border=true&title_color=2563EB&text_color=71717A" alt="Top Languages" />
+</div>
