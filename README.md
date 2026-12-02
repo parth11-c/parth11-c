@@ -74,17 +74,3 @@
     </td>
   </tr>
 </table>
-
----
-
-### `04` · Telemetry & Activity
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=parth11-c&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=71717A&currStreakNum=38BDF8&sideNums=71717A&dates=71717A" alt="GitHub Streak Stats" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parth11-c&bg_color=09090B&color=94A3B8&line=38BDF8&point=6366F1&area=true&hide_border=true" alt="Contribution Activity Graph" />
-</div>
