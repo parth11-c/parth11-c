@@ -29,7 +29,6 @@
 
 - **Engineering Focus:** Designing and shipping resilient full-stack web and mobile applications—from backend microservices and database architecture to responsive interfaces.
 - **Current Exploration:** Cloud-native deployments, DevOps automation, AI-assisted workflows, and modern **WordPress** publishing architectures.
-- **Languages:** <kbd>English</kbd> <kbd>Hindi</kbd> <kbd>Marathi</kbd> <kbd>German — B1 (Intermediate)</kbd>
 - **Status:** Open to full-stack engineering roles, freelance builds, and open-source collaboration.
 
 ---
@@ -81,23 +80,11 @@
 ### `04` · Telemetry & Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=parth11-c&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=6366F1&text_color=71717A" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parth11-c&layout=compact&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=71717A" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=parth11-c&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=71717A&currStreakNum=38BDF8&sideNums=71717A&dates=71717A" alt="GitHub Streak Stats" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parth11-c&bg_color=00000000&color=71717A&line=38BDF8&point=6366F1&area=true&hide_border=true" alt="Contribution Activity Graph" />
-</div>
-
-<br/>
-
-<!-- Animated Contribution Snake (Automatically adapts to GitHub Dark & Light themes) -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parth11-c/parth11-c/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/parth11-c/parth11-c/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/parth11-c/parth11-c/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parth11-c&bg_color=09090B&color=94A3B8&line=38BDF8&point=6366F1&area=true&hide_border=true" alt="Contribution Activity Graph" />
 </div>
