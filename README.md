@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/parthbhende/">
     <img src="https://img.shields.io/badge/LinkedIn-09090B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
-  <a href="mailto:parthbhende11@gmail.com">
+  <a href="parthbhende11@gmail.com">
     <img src="https://img.shields.io/badge/Email-09090B?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/parthbhende/">
