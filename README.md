@@ -3,7 +3,7 @@
 # Parth Bhende
 
 <a href="https://parth11-c.github.io/PortfolioWebsite/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Full-Stack+Software+Engineer;Java+%26+Spring+Boot+%C2%B7+React+%26+React+Native;Cloud%2C+DevOps+%26+AI+Systems+Explorer;Multilingual+Developer+%C2%B7+German+(B1)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Full-Stack+Software+Engineer;Java+%26+Spring+Boot+%C2%B7+React+%26+React+Native;Cloud%2C+DevOps+%26+AI+Systems+Explorer;Multilingual+Developer+%C2%B7+ " alt="Typing SVG" />
 </a>
 
 <p>
