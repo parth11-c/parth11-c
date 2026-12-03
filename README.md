@@ -17,8 +17,7 @@
     <img src="https://img.shields.io/badge/Email-09090B?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/parthbhende/">
-    <img src="https://img.shields.io/badge/German-B1_Intermediate-1D4ED8?style=for-the-badge" alt="German B1" />
-  </a>
+   </a>
 </p>
 
 </div>
