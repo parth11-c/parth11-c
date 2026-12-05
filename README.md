@@ -34,7 +34,7 @@
 
 ### . Projects
 
-- ***ClgMart:https://clg-mart-website.vercel.app/
+- **ClgMart**:https://clg-mart-website.vercel.app/
 
 ### `02` · Architecture & Stack .
 
