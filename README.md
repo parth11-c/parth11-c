@@ -32,7 +32,7 @@
 
 ---
 
-### `02` · Architecture & Stack
+### `02` · Architecture & Stack .
 
 <div align="center">
 
