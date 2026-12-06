@@ -36,6 +36,7 @@
 
 - **ClgMart**:https://clg-mart-website.vercel.app/
 - **GrowOrbit**:https://grow-oribit.vercel.app/
+- **AORA**:https://aora-black.vercel.app/
 
 ### `02` · Architecture & Stack .
 
