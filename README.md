@@ -38,7 +38,7 @@
 - **ClgMart**:https://clg-mart-website.vercel.app/
 - **GrowOrbit**:https://grow-oribit.vercel.app/
 - **AORA**:https://aora-black.vercel.app/
-- **GermanPrüfungs**:https: https://german-exam-platform-ffgp4s0uz-parth11-cs-projects.vercel.app/
+- **GermanPrüfungs**:https://german-exam-platform-brown.vercel.app/
 ### `02` · Architecture & Stack .
 
 <div align="center">
