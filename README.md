@@ -29,6 +29,7 @@
 - **Engineering Focus:** Designing and shipping resilient full-stack web and mobile applications—from backend microservices and database architecture to responsive interface.
 - **Current Exploration:** Cloud-native deployments, DevOps automation, AI-assisted workflows, and modern **WordPress** publishing architectures.
 - **Status:** Open to full-stack engineering roles, freelance builds, and open-source collaboration.
+- **Portfoli:** https://parth11-c.github.io/Current-Portfolio/
 
 ---
 
