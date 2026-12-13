@@ -75,7 +75,7 @@
   <tr>
     <td colspan="2" valign="top">
       <h4>🛍️ ClgMart — Campus Marketplace</h4>
-      <p>Peer-to-peer student commerce platform built for verified college communities to buy, sell, and exchange essentials locally.</p>
+      <p>Peer-to-peer student commerce platform built for verified college communities to buy, sell, and exchange essentials. </p>
       <p><kbd>Full-Stack</kbd> <kbd>Marketplace</kbd></p>
     </td>
   </tr>
